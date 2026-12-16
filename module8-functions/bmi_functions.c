@@ -22,3 +22,7 @@ void categorizeBMI(float bmi) {
     else if (bmi < 30.0) printf("Category: Overweight\n");
     else printf("Category: Obese\n");
 }
+
+
+
+https://share.google/aimode/a3ggVtW74UEP60gLc
